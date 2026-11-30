@@ -1,0 +1,46 @@
+# .NET ve IDE çıktıları
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+.DS_Store
+
+# Yerel eğitim verileri, kişisel fotoğraflar ve kayıtlar
+[Ee]gitim[Ff]otograflari/
+EğitimFotoğrafları/
+[Tt]raining[Dd]ata/
+[Pp]rivate/
+[Pp]rivate[Pp]hotos/
+[Pp]hotos/
+[Ss]creenshots/
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[bB][mM][pP]
+*.[wW][eE][bB][pP]
+*.[gG][iI][fF]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[hH][eE][iI][cC]
+*.[aA][vV][iI]
+*.[mM][pP]4
+*.[mM][oO][vV]
+
+# Kişisel model dosyaları; resmî tespit modeli istisnadır.
+[Mm]odels/
+*.[xX][mM][lL]
+*.[yY][mM][lL]
+*.[yY][aA][mM][lL]
+*.xml.gz
+*.yml.gz
+*.yaml.gz
+*.onnx
+*.model
+*.bin
+*.dat
+*.pkl
+!/Assets/haarcascade_frontalface_default.xml
