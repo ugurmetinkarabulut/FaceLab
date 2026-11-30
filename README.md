@@ -85,15 +85,13 @@ Kameranın ilk açılışı veya kapanışı Windows sürücüsünün yanıtına
 
 Kendi fotoğraflarınızı veya açık rıza veren gönüllülerin fotoğraflarını kullanın. Eğitim verileri, fotoğraflar ve kamera kareleri yerel olarak işlenir. Kamera elle başlatılır ve görüntü önizleme alanında görünür. Veri yükleme, otomatik kayıt ve model dışa aktarma işlevleri bulunmaz. Kişisel görüntüleri, etiketleri ve kişisel model dosyalarını GitHub’da yayımlamayın. `.gitignore` yaygın fotoğraf ve model türlerini ve yerel veri klasörlerini kapsar. Commit içeriğini paylaşmadan önce kontrol edin.
 
-## Ekran görüntüleri
+## Ekran görüntüsü ve Windows doğrulaması
 
-### 1. Fotoğrafta yüz tespiti
+Windows 11 x64 üzerinde Debug derlemesi, uygulama açılışı, derleme çıktısındaki yerel OpenCV DLL dosyası ve Haar Cascade XML dosyası doğrulandı. Yerel örnek fotoğrafta bir yüz tespit edildi. Fotoğraf alanı paylaşım için kadraj dışında bırakıldı.
 
-Windows testi sonrasında kutuları ve yüz sayısını gösteren, paylaşımı onaylanmış gerçek uygulama görüntüsü `docs/screenshots/yuz-tespiti.png` olarak eklenecek.
+![FaceLab sonuç panelinde tespit edilen yüz sayısı 1](docs/screenshots/yuz-tespiti.png)
 
-### 2. Fotoğrafta veya kamerada yüz tanıma
-
-Windows testi sonrasında kişi etiketi, **Bilinmiyor** sonucu veya LBPH uzaklığını gösteren, paylaşımı onaylanmış gerçek uygulama görüntüsü `docs/screenshots/yuz-tanima.png` olarak eklenecek. Paylaşmadan önce yüzleri, kişisel etiketleri ve özel dosya yollarını görünmez hâle getirin.
+İki etiketli uygun örnek set bulunmadığından LBPH eğitimi ve yüz tanıma sonucu doğrulanmadı. Kamera ayrıca denenmedi.
 
 ## Proje belgeleri
 
