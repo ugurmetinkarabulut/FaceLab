@@ -87,9 +87,9 @@ Kendi fotoğraflarınızı veya açık rıza veren gönüllülerin fotoğraflar�
 
 ## Ekran görüntüsü ve Windows doğrulaması
 
-Windows 11 x64 üzerinde Debug derlemesi, uygulama açılışı, derleme çıktısındaki yerel OpenCV DLL dosyası ve Haar Cascade XML dosyası doğrulandı. Yerel örnek fotoğrafta bir yüz tespit edildi. Fotoğraf alanı paylaşım için kadraj dışında bırakıldı.
+Windows 11 x64 üzerinde Debug derlemesi, uygulama açılışı, derleme çıktısındaki yerel OpenCV DLL dosyası ve Haar Cascade XML dosyası doğrulandı. FaceLab, örnek astronot fotoğrafında bir yüz tespit etti. Ekran görüntüsünde tespit kutusu ve yüz sayısı görünüyor. [Fotoğraf kaynağı ve kullanım bilgisi](https://scikit-image.org/docs/0.26.x/api/skimage.data.html#skimage.data.astronaut)
 
-![FaceLab sonuç panelinde tespit edilen yüz sayısı 1](docs/screenshots/yuz-tespiti.png)
+![FaceLab astronot örneğinde yüz tespit kutusu ve sonuç paneli](docs/screenshots/yuz-tespiti.png)
 
 İki etiketli uygun örnek set bulunmadığından LBPH eğitimi ve yüz tanıma sonucu doğrulanmadı. Kamera ayrıca denenmedi.
 
