@@ -4,8 +4,8 @@ FaceLab, Fırat Üniversitesi Yazılım Mühendisliği 2. sınıf **YMH219 Nesne
 
 | Öğrenci bilgisi | Değer |
 | --- | --- |
-| Adı soyadı | … |
-| Öğrenci numarası | … |
+| Adı soyadı | Uğur Metin Karabulut |
+| Öğrenci numarası | 250541103 |
 
 ## Tespit ve tanıma
 
@@ -89,11 +89,11 @@ Kendi fotoğraflarınızı veya açık rıza veren gönüllülerin fotoğraflar�
 
 ### 1. Fotoğrafta yüz tespiti
 
-Windows testi sonrasında kutuları ve yüz sayısını gösteren gerçek uygulama görüntüsü eklenecek.
+Windows testi sonrasında kutuları ve yüz sayısını gösteren, paylaşımı onaylanmış gerçek uygulama görüntüsü `docs/screenshots/yuz-tespiti.png` olarak eklenecek.
 
 ### 2. Fotoğrafta veya kamerada yüz tanıma
 
-Windows testi sonrasında kişi etiketi, **Bilinmiyor** sonucu veya LBPH uzaklığını gösteren gerçek uygulama görüntüsü eklenecek. Herhangi bir yayımlamada yüzleri ve kişisel etiketleri görünmez hâle getirin.
+Windows testi sonrasında kişi etiketi, **Bilinmiyor** sonucu veya LBPH uzaklığını gösteren, paylaşımı onaylanmış gerçek uygulama görüntüsü `docs/screenshots/yuz-tanima.png` olarak eklenecek. Paylaşmadan önce yüzleri, kişisel etiketleri ve özel dosya yollarını görünmez hâle getirin.
 
 ## Proje belgeleri
 

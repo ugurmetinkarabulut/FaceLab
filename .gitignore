@@ -44,3 +44,9 @@ EğitimFotoğrafları/
 *.dat
 *.pkl
 !/Assets/haarcascade_frontalface_default.xml
+
+# Paylaşımı onaylanmış iki teslim ekran görüntüsü için ayrılan yollar
+!/docs/screenshots/
+/docs/screenshots/**
+!/docs/screenshots/yuz-tespiti.png
+!/docs/screenshots/yuz-tanima.png
